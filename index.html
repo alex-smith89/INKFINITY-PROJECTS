@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="with=device-width, initial-scale=1.0">
+        <title>Inkfinity - Print Heaven</title>
+        <link rel="stylesheet" href="css/style.css">
+
+
+<!--CSS for top rated products-->
+        <style>
+            .slider{
+                width: 90%;
+                margin: auto;
+                height: 500px;
+                box-sizing: border-box;
+                overflow: hidden;
+                box-shadow: 5px 5px 10px white;
+            }
+            h1{
+                text-align: center;
+                font-size: 30pxpx;
+            }
+         p{
+            text-align: center;
+            font-size: 20px;
+         }
+         h2{
+            text-align: right; 
+            font-size: 18px;
+         }
+             checked{
+            color: orange;
+         }
+         p1{
+            font-size: 14px;
+         }
+         body {
+        background-image: url('image/printer.jpg');
+        height: 100%;
+        width: 100%;
+}
+h3{
+      font-family:Calibri ;
+    font-weight: bold;
+   }
+   a{
+      color: black;
+   }
+        </style>
+
+
+    </head>
+    <body style="background-color: black;">
+        <section class="header">
+            <!--Start nav Section-->
+            <nav>
+                <a href="index.html"><img src="image/logo.png" alt="#" width="500px"></a>
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="html/pw.html">PRODUCT</a></li>
+                        <li><a href="html/blog.html">BLOG</a></li>
+                        <li><a href="html/reference.html">REFERENCE</a></li>
+                        <li><a href="html/contact us.html">CONTACT </a></li>
+                          <li><a href="#" id="cartIcon" onclick="openCart()">CART:<span id="cartCount">0</span></a></li>
+
+                    </ul>
+                    </div>
+                
+            </nav>
+            <!--End nav Section-->
+            <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+            <div class="text-box">
+                <h1>INKFINITY</h1>
+                <p>Print Beyond Boundaries with Our Printers</p>
+                <a href="html/about us.html" class="hero-btn"><span>About Us</span></a>
+            </div>
+        </section>
+
+        <div class="slider">
+            <div id="img">
+                <img src="image/sliderp1.jpg" width="800px" height="700px" style="padding: 40px;">
+            </div>
+        </div>
+        <!--Products-->
+        <section class="Products">
+            <h1 style="color: #E1E1E1;">Products Available</h1>
+                </section>
+
+	
+ 
+ 
+
+        <section>
+        	<h1 style="color: #E1E1E1; text-align: center;
+        	font-family: Calibri; font-size: 50px;">Top Rated Printers</h1>
+        </section>
+
+        <!--Top Rated Product main page -->
+        <section>
+        	<table width="100%">
+        		<tr>
+        			<th class="changebackgroundbus"><h2><mark style="background-color: red;">Discount: -4%</mark></h2><img src="image/home1.jpg" width="300px" height="250px"><p>HP Smart Tank 5101 <br><br><br>
+                  <button class="star">&#9733;</button><p1>4.9/5 &nbsp; &nbsp; (73 sold)</p1><br>
+                  Old Price: <del style="text-decoration-color:black; color:red">Rs.25899.76</del><br>New Price: Rs.24863.25</p><form>
+   <label for="quantity">Quantity:</label><input type="number" id="quantity" min="1" max="10" value="0"></form><br>
+  <h3><a href="description.html"> Description of the product</a></h3>
+   <br><br>
+<button onclick="addToCart('HP Smart Tank 5101 ', 'quantity')"><h3>Add to Cart</h3></button>
+<button onclick="shopNow()"><h2>Shop Now</h2></button>
+</th>
+
+<th class="changebackgroundbus"><h2><mark style="background-color: red;">Discount: -10%</mark></h2><img src="image/le3.jpg" width="300px"height="250px"><p>HP Laser Jet Pro M501dn<br><br>
+    <button class="star">&#9733;</button><p1>4.9/5 &nbsp; &nbsp; (91 sold)</p1><br>
+   Old Price: <del style="text-decoration-color:black; color:red">Rs.87667</del><br>New Price: Rs.78900</p><form>
+  <label for="quantity1">Quantity:</label><input type="number" id="quantity1" min="1" max="10" value="0"></form><br>
+<h3><a href="description.html"> Description of the product</a></h3>
+   <br><br>
+<button onclick="addToCart('HP Laser Jet Pro M501dn ', 'quantity1')"><h3>Add to Cart</h3></button>
+<button onclick="shopNow()"><h2>Shop Now</h2></button></th>
+
+<th class="changebackgroundbus"><h2><mark style="background-color: red;">Discount: -4%</mark></h2><img src="image/ink2.jpg" width="300px" height="250px"><p>HP Smart Tank 5000 <br><br><br>
+                  <button class="star">&#9733;</button><p1>4.8/5 &nbsp; &nbsp; (77 sold)</p1><br>
+                  Old Price: <del style="text-decoration-color:black; color:red">Rs.8456.76</del><br>New Price: Rs.7888.25</p><form>
+  <label for="quantity2">Quantity:</label><input type="number" id="quantity2" min="1" max="10" value="0"></form><br>
+  <h3><a href="description.html"> Description of the product</a></h3>
+   <br><br>  
+<button onclick="addToCart('HP Smart Tank 5000 ', 'quantity2')"><h3>Add to Cart</h3></button>
+<button onclick="shopNow()"><h2>Shop Now</h2></button>
+</th>
+                </tr>
+            
+                <tr>
+
+	<th class="changebackgroundbus"><h2><mark style="background-color: red;">Discount: -10%</mark></h2><img src="image/le2.jpg" width="300px"height="250px"><p>HP Laser Jet Enterprise M406dn<br><br>
+       <button class="star">&#9733;</button><p1>4.7/5 &nbsp; &nbsp; (79 sold)</p1><br>
+   Old Price: <del style="text-decoration-color:black; color:red">Rs.70500</del><br>New Price: Rs.63450</p><form>
+    <label for="quantity3">Quantity:</label><input type="number" id="quantity3" min="1" max="10" value="0"></form><br>
+  <h3><a href="description.html"> Description of the product</a></h3>
+   <br><br>  
+<button onclick="addToCart('HP Laser Jet Enterprise M406dn ', 'quantity3')"><h3>Add to Cart</h3></button>
+<button onclick="shopNow()"><h2>Shop Now</h2></button>
+ </th>
+
+<th class="changebackgroundbus"><h2><mark style="background-color: red;">Discount: -10%</mark></h2>
+                  <img src="image/bus2.jpg" width="300px"><p>HP Color LaserJet Pro MFP<br>4301fdw Wireless Printer<br><br>
+                     <button class="star">&#9733;</button><p1>4.7/5 &nbsp; &nbsp; (82 sold)</p1><br>
+                     Old Price: <del style="text-decoration-color:black; color:red">Rs.198000</del><br>New Price: Rs.178200 </p><form>
+ <label for="quantity4">Quantity:</label>
+  <input type="number" id="quantity4" min="1" max="10" value="0">
+</form><br>
+<h3><a href="description.html"> Description of the product</a></h3>
+   <br><br>  
+<button onclick="addToCart('HP Color LaserJet Pro MFP 4301fdw Wireless Printer ', 'quantity4')"><h3>Add to Cart</h3></button>
+<button onclick="shopNow()"><h2>Shop Now</h2></button></th>
+
+<th class="changebackgroundbus"><h2><mark style="background-color: red;">Discount: -5%</mark></h2><img src="image/le5.jpg" width="300px"height="250px"><p>Xerox B225/DNI Multifunction <br>Monochrome Printer<br><br>
+   <button class="star">&#9733;</button><p1>4.6/5 &nbsp; &nbsp; (71 sold)</p1><br>
+   Old Price: <del style="text-decoration-color:black; color:red">Rs.17160</del><br>New Price: Rs.16302</p><form>
+    <label for="quantity5">Quantity:</label><input type="number" id="quantity5" min="1" max="10" value="0"></form><br>
+  <h3><a href="description.html"> Description of the product</a></h3>
+   <br><br>  
+<button onclick="addToCart('Xerox B225/DNI Multifunction ', 'quantity5')"><h3>Add to Cart</h3></button>
+<button onclick="shopNow()"><h2>Shop Now</h2></button>
+  </th>
+
+  
+  </tr>
+</table>
+
+<!--Footer Section-->
+<footer class="footer">
+   <div class="container">
+      <div class="row">
+         <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="html/pw.html">Product</a></li>
+               <li><a href="html/blog.html">Blog</li>
+                <li><a href="html/about us.html">About Us</a></li>
+                <li><a href="html/contact us.html">Contact</a></li>
+                    <li><a href="html/reference.html">Reference</a></li>
+            </ul>
+            </div>
+    <div class="footer-col">
+            <h4>Payment Methods</h4>
+        <img src= "image/visa.png" alt="Visa" width="50" height="50">
+        <img src= "image/esewa1.jfif" alt="esewa" width="80" height="50">
+   
+            </div>
+   <div class="footer-col">
+            <h4>Online shop</h4>
+            <ul>
+               <li><a href="html/business.html">Business Printers</a></li>
+                <li><a href="html/laser.html">Laser Printers</a></li>
+                  <li><a href="html/inkjet.html">Inkjet Printers</a></li>
+                  <li><a href="html/home.html">Home Printers</a></li>
+                  <li><a href="html/tank.html">Tank Printers</a></li>
+                  <li><a href="html/top.html">Top Rated Printers</a></li>
+            </ul>
+            </div>
+
+
+             <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+            
+               <a href="https://www.instagram.com/">
+        <img src= "image/instagram.png" alt="Instagram" width="50" height="50">
+      </a>
+      <a href="https://www.facebook.com/">
+        <img src="image/facebook.png" alt="Facebook" width="50" height="50">
+      </a>
+      <a href="https://twitter.com/">
+        <img src="image/twiter.png" alt="Twitter" width="50" height="50">
+      </a>
+               </div>
+            </div>
+         </div>
+      </div>
+
+
+
+ </footer>
+ <!--End of footer Section-->
+</section>
+
+<script>
+/*For add to cart option*/
+
+
+   var cartCount = 0;
+   function addToCart(productName, quantityId){
+      var quantity = document.getElementById(quantityId).value;
+      cartCount+=parseInt(quantity);
+      document.getElementById("cartCount").innerText=cartCount;
+      alert("added "+quantity+ " "+ productName +"to the cart!");
+   }
+   function openCart(){
+      alert("Cart is open!");
+
+   }
+
+function shopNow(){
+   alert("Your order is successfully confirmed");
+   alert("Thank you for shopping with us");
+}
+
+
+var images = ["image/sliderp2.jpg","image/sliderp3.jpg","image/sliderp4.jpg"];
+    var x=0;
+    var img = document.getElementById("img");
+    setInterval(slider,3000);
+
+    function slider(){
+        if(x<images.length)
+        {
+            x=x+1;
+        }
+        else{
+            x=1;
+        }
+        //alert(image[x-1])
+        img.innerHTML="<img src="+images[x-1]+">";
+    }
+
+
+</script>
+</body>
+</html>
